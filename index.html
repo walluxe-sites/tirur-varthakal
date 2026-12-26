@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ml">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10213a">
+  <meta name="description" content="തിരൂരിലെയും പരിസര പ്രദേശങ്ങളിലെയും ഏറ്റവും പുതിയ വാർത്തകൾ. Tirur Varthakal — local news in Malayalam and English.">
+  <title>തിരൂർ വാർത്തകൾ | Tirur Varthakal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Malayalam:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span id="today-label">TIRUR • LOCAL NEWS</span>
+      <span class="top-note" data-i18n="topNote">നിങ്ങളുടെ നാടിന്റെ വാർത്തകൾ</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Tirur Varthakal home">
+        <span class="brand-mark">TV</span>
+        <span class="brand-copy">
+          <strong>തിരൂർ വാർത്തകൾ</strong>
+          <small>TIRUR VARTHAKAL</small>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#home" data-i18n="navHome">ഹോം</a>
+        <a class="nav-link" href="#latest" data-i18n="navLatest">പുതിയ വാർത്തകൾ</a>
+        <a class="nav-link" href="#categories" data-i18n="navCategories">വിഭാഗങ്ങൾ</a>
+        <a class="nav-link" href="#about" data-i18n="navAbout">ഞങ്ങളെക്കുറിച്ച്</a>
+      </nav>
+      <div class="header-actions">
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language">EN</button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="#home" data-i18n="navHome">ഹോം</a>
+      <a href="#latest" data-i18n="navLatest">പുതിയ വാർത്തകൾ</a>
+      <a href="#categories" data-i18n="navCategories">വിഭാഗങ്ങൾ</a>
+      <a href="#about" data-i18n="navAbout">ഞങ്ങളെക്കുറിച്ച്</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="breaking-wrap">
+      <div class="container breaking-bar">
+        <span class="breaking-label"><i></i><span data-i18n="breaking">പ്രധാന വാർത്ത</span></span>
+        <p id="breaking-text" data-i18n="breakingDefault">തിരൂരിലെയും പരിസര പ്രദേശങ്ങളിലെയും വാർത്തകൾ ഇവിടെ വായിക്കാം.</p>
+        <span class="breaking-live">LIVE</span>
+      </div>
+    </section>
+
+    <section class="hero-section container">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroEyebrow">നിങ്ങളുടെ നാട്ടിൽ നിന്ന്, നിങ്ങൾക്കായി</span></span>
+        <h1 data-i18n="heroTitle">തിരൂരിന്റെ<br><em>ഓരോ വാർത്തയും.</em></h1>
+        <p data-i18n="heroDescription">തിരൂരിലെയും സമീപ പ്രദേശങ്ങളിലെയും വിശ്വസനീയമായ പ്രാദേശിക വാർത്തകൾ ഒരിടത്ത്.</p>
+        <a class="primary-button" href="#latest"><span data-i18n="readNews">വാർത്തകൾ വായിക്കാം</span><span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo" role="img" aria-label="Tirur town view"></div>
+        <div class="hero-photo-caption">
+          <span class="caption-pin">●</span>
+          <span><strong>തിരൂർ</strong><small data-i18n="heroCaption">മലപ്പുറം • കേരളം</small></span>
+        </div>
+        <div class="hero-stamp"><strong>LOCAL</strong><span>NEWS<br>FOR ALL</span></div>
+      </div>
+    </section>
+
+    <section class="container latest-section" id="latest">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker" data-i18n="latestKicker">അറിയേണ്ട വാർത്തകൾ</span>
+          <h2 data-i18n="latestTitle">പുതിയ വാർത്തകൾ</h2>
+        </div>
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" placeholder="വാർത്ത തിരയുക..." data-i18n-placeholder="searchPlaceholder">
+        </label>
+      </div>
+
+      <div class="category-row" id="categories">
+        <button class="category-chip selected" data-category="all" data-i18n="allNews">എല്ലാം</button>
+        <button class="category-chip" data-category="local" data-i18n="catLocal">പ്രാദേശികം</button>
+        <button class="category-chip" data-category="kerala" data-i18n="catKerala">കേരളം</button>
+        <button class="category-chip" data-category="education" data-i18n="catEducation">വിദ്യാഭ്യാസം</button>
+        <button class="category-chip" data-category="sports" data-i18n="catSports">കായികം</button>
+        <button class="category-chip" data-category="national" data-i18n="catNational">ദേശീയം</button>
+      </div>
+
+      <div class="news-grid" id="news-grid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="empty-state">
+        <span>⌕</span>
+        <h3 data-i18n="emptyTitle">വാർത്തകൾ കണ്ടെത്താനായില്ല</h3>
+        <p data-i18n="emptyDescription">മറ്റൊരു വാക്ക് ഉപയോഗിച്ച് തിരയൂ.</p>
+      </div>
+      <div class="load-more-wrap"><button class="outline-button" id="load-more" type="button" data-i18n="loadMore">കൂടുതൽ വാർത്തകൾ</button></div>
+    </section>
+
+    <section class="newsletter-band">
+      <div class="container newsletter-inner">
+        <div>
+          <span class="section-kicker light-kicker" data-i18n="communityKicker">നാടിന്റെ ശബ്ദം</span>
+          <h2 data-i18n="communityTitle">നിങ്ങളുടെ ചുറ്റുപാടിലെ വാർത്തകളും പ്രധാനമാണ്.</h2>
+          <p data-i18n="communityDescription">വാർത്തകളും വിവരങ്ങളും ഞങ്ങളുമായി പങ്കുവെക്കൂ.</p>
+        </div>
+        <a class="white-button" href="https://wa.me/?text=%E0%B4%A4%E0%B4%BF%E0%B4%B0%E0%B5%82%E0%B5%BC%20%E0%B4%B5%E0%B4%BE%E0%B5%BC%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%95%E0%B5%BE" target="_blank" rel="noopener"><span data-i18n="shareTip">വാർത്ത പങ്കുവെക്കൂ</span><span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="about">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark">TV</span>
+        <span class="brand-copy"><strong>തിരൂർ വാർത്തകൾ</strong><small>TIRUR VARTHAKAL</small></span>
+      </a>
+      <p data-i18n="footerText">തിരൂരിലെയും പരിസര പ്രദേശങ്ങളിലെയും വാർത്തകൾ അറിയാനുള്ള നിങ്ങളുടെ ഡിജിറ്റൽ ഇടം.</p>
+      <div class="footer-bottom"><span>© <span id="year"></span> Tirur Varthakal</span><span data-i18n="footerDisclaimer">വാർത്തകൾ പ്രസിദ്ധീകരിക്കുന്നതിന് മുമ്പ് പരിശോധിക്കുക.</span></div>
+    </div>
+  </footer>
+
+  <dialog class="article-dialog" id="article-dialog">
+    <button class="dialog-close" id="dialog-close" aria-label="Close article">×</button>
+    <div id="article-detail"></div>
+  </dialog>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
